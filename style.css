@@ -1,0 +1,566 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.container1 {
+    font-family: Arial, sans-serif;
+    background-color: #add8e6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.logo-area {
+    margin-bottom: 25px;
+}
+
+.logo-area img {
+    width: 130px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #333;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.login-from input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #f0f0f0;
+}
+
+.opsi {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0;
+}
+
+.opsi button {
+    background-color: rgb(24, 222, 212);
+    margin: 0 5px;
+    padding: 13px 10px;
+    border: none;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    color: #333;
+}
+
+.opsi button:hover {
+    background-color: rgb(119, 151, 150);
+}
+
+.sign-in button {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6495ed;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sign-in button:hover {
+    background-color: #1656cd;
+}
+
+.forget-password {
+    display: flex;
+    margin-top: 25px;
+    color: #555;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.container2 {
+    width: 90%;
+    margin: auto;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.container2 h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.progress {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: pink;
+}
+
+.progress-saba p {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "CTRS" 0;
+
+}
+
+.persen {
+    padding: 0 20px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 15px solid gray;
+    border-top: 15px solid blue;
+    border-right: 15px solid blue;
+    border-bottom: 15px solid blue;
+    background: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hafalan-terakhir {
+    width: 400px;
+    background-color: #6495ed;
+    padding: 15px;
+}
+
+.hafalan-terakhir p {
+    font-weight: 700;
+    font-size: 18px;
+    font-family: "Science Gothic", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "slnt" 0,
+        "wdth" 100,
+        "CTRS" 0;
+}
+
+.content-hafalan {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.target-dan-grafik {
+    display: flex;
+    gap: 12rem;
+    justify-content: center;
+}
+
+.target {
+    width: 400px;
+    background: pink;
+    padding: 20px;
+}
+
+.target-hari-ini p {
+    margin-top: 10px;
+    font-weight: 600;
+    font-family: "Exo 2", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.seluruh-grafik {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.grafik {
+    width: 400px;
+    background: #d7cbcb;
+    padding: 20px;
+}
+
+.kotak {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.content-grafik {
+    width: 20px;
+    height: 50px;
+    background: #c28d8d;
+}
+
+.container3 {
+    padding: 40px;
+    background-color: rgb(237, 237, 202);
+}
+
+.container3 h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    font-family: "Permanent Marker", cursive;
+    font-style: normal;
+}
+
+.dua-konten {
+    display: flex;
+    justify-content: center;
+    gap: 12rem;
+    flex-wrap: wrap;
+}
+
+.content1 {
+    width: 350px;
+    background-color: pink;
+    padding: 30px;
+    text-align: center;
+    font-family: "Permanent Marker", cursive;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.isi-content {
+    margin: 20px 0;
+}
+
+.isi-content img {
+    width: 80px;
+}
+
+.btn {
+    background: #1e64d0;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #1656cd;
+}
+
+.content2 {
+    width: 350px;
+    background-color: pink;
+    padding: 30px;
+    text-align: center;
+    font-family: "Permanent Marker", cursive;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.content-nilai {
+    display: flex;
+    gap: 20px;
+}
+
+.content-nilai p {
+    display: flex;
+    align-items: center;
+}
+
+.perkembangan {
+    text-align: center;
+    padding: 40px 0 10px;
+}
+
+.perkembangan h1 {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: "Changa One", sans-serif;
+    font-style: italic;
+
+}
+
+.perkembangan {
+    background-color: #b4cdd5;
+}
+
+.container4 {
+    display: flex;
+    justify-content: center;
+    grid-area: 40px;
+    padding: 30px;
+    background-color: #b4cdd5;
+}
+
+.isi-dua-content {
+    display: flex;
+    justify-content: center;
+    gap: 12rem;
+    flex-wrap: wrap;
+}
+
+.konten1 {
+    background: #c78398;
+    width: 360px;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.konten1 h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.lis-predikat p {
+    margin-left: 5px;
+    padding-bottom: 3px;
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.isi-grafik {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 160px;
+    margin-top: 10px;
+}
+
+.persegi {
+    width: 40px;
+    background: #bf3f3f;
+    border-radius: 6px;
+}
+
+.bulan {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.laporan {
+    background-color: #6495ed;
+    /* margin-bottom: 3rem; */
+}
+
+.laporan h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin-bottom: 3rem;
+    padding-top: 2rem;
+    font-family: "Rubik Wet Paint", system-ui;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.container5 {
+    background-color: #6495ed;
+    margin-bottom: 3rem;
+}
+
+.search-santri input {
+    width: 65%;
+    display: flex;
+    margin-left: 270px;
+    justify-content: center;
+    padding: 15px;
+    margin-bottom: 50px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    background-color: #f0f0f0;
+
+}
+
+.tiga-content {
+    display: flex;
+    justify-content: space-around;
+    gap: 12rem;
+    flex-wrap: wrap;
+}
+
+.is-content {
+    background: #edadc1;
+    /* width: 350px; */
+    border-radius: 10px;
+    padding: 25px 10px;
+    margin-bottom: 2rem;
+}
+
+.total-semuanya {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.totalnya {
+    width: 200px;
+}
+
+.totalnya p {
+    justify-content: center;
+    display: flex;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.konten-santri h1 {
+    display: flex;
+    margin-bottom: 2rem;
+    padding-left: 1rem;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.isi-isi-content {
+    padding-left: 2rem;
+    display: flex;
+}
+
+.isi-content-santri {
+    background-color: #cf9797;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    margin-bottom: 4rem;
+}
+
+.foto-santri img {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+.foto-santri p {
+    margin: 15px 15px 15px;
+    font-size: 1.2em;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+}
+
+.nilainya-santri {
+    display: flex;
+    justify-content: flex-end;
+    gap: 5rem;
+    margin-top: 3rem;
+    padding-left: 12rem;
+    margin-left: 6rem;
+}
+
+.rata-nilai-santri {
+    background: #edadc1;
+    /* width: 100px; */
+    border-radius: 10px;
+    padding: 25px 25px;
+    margin-bottom: 2rem;
+}
+
+.nilai1 {
+    gap: 1rem;
+    width: 30vh;
+}
+
+.kriteria {
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Titan One", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.angka-nilai {
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Titan One", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.isi-konten-2 {
+    padding: 0 20px;
+}
+
+.konten2 {
+    background: #c78398;
+    /* width: 360px; */
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.konten2 h2 {
+    font-family: "Titan One", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.bulan2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    font-family: "Titan One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 25px;
+    padding-bottom: 2rem;
+    font-family: "Rubik Wet Paint", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+}
